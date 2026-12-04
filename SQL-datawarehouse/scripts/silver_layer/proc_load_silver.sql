@@ -33,7 +33,7 @@
     - ERP country codes: DE -> Germany; US/USA -> United States.
 ==============================================================================*/
 
-CREATE OR ALTER PROCEDURE silver.load_bronze_to_silver
+CREATE OR ALTER PROCEDURE silver.load_silver
 AS
 BEGIN
     SET NOCOUNT ON;
